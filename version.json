@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.7.2",
+  "versionCode": 10,
+  "versionName": "1.7.3",
   "apkUrl": "https://raw.githubusercontent.com/Hackerbaby11/chips-updates/main/app-debug.apk",
   "notes": "Refresh speed from 0.1 s, one tap per amount, retries after a failed order"
 }
