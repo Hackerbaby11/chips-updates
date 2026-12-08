@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "1.8",
+  "versionCode": 24,
+  "versionName": "1.9",
   "apkUrl": "https://raw.githubusercontent.com/Hackerbaby11/chips-updates/main/app-debug.apk",
-  "notes": "Payment removed, free app"
+  "notes": "Faster amount tap, free app"
 }
