@@ -1,6 +1,6 @@
 {
-  "versionCode": 24,
-  "versionName": "1.9",
+  "versionCode": 25,
+  "versionName": "1.7.1",
   "apkUrl": "https://raw.githubusercontent.com/Hackerbaby11/chips-updates/main/app-debug.apk",
-  "notes": "Faster amount tap, free app"
+  "notes": "Back to 1.7.1 behaviour, speed from 0.1 s"
 }
